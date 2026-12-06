@@ -1,0 +1,18 @@
+[package]
+name = "bedrock-data-core"
+description = "Core types for Rustone Bedrock Data: versions, build identity, canonical JSON"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+hex.workspace = true
+chrono.workspace = true

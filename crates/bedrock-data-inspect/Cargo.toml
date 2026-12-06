@@ -1,0 +1,21 @@
+[package]
+name = "bedrock-data-inspect"
+description = "Static ELF/PE inspection and build comparison (never executes the binary)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+bedrock-data-core.workspace = true
+object.workspace = true
+sha2.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

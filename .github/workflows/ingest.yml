@@ -1,0 +1,44 @@
+# Manual only. Downloads the newest official archives, verifies them against the origin's
+# Content-MD5, inspects the executables and records immutable build manifests (metadata only).
+# Archives and executables live in the runner's cache and are never committed or uploaded.
+# Manifests are recorded UNSIGNED: automatic signing is intentionally not configured.
+name: Ingest new builds
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: registry-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  BRANCH: automation/registry-ingest
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal
+      - run: cargo build --release
+      - run: ./target/release/bedrock-data --cache-dir "$RUNNER_TEMP/bds-cache" sync
+      - run: ./target/release/bedrock-data registry validate
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain registry)" ]; then echo "Nothing new."; exit 0; fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add registry
+          git commit -m "registry: record verified build manifests"
+          git push --force origin "$BRANCH"
+          BODY="Build manifests recorded by \`bedrock-data sync\`. Hashes were computed by Rustone; the origin-published Content-MD5 was verified. Manifests are unsigned. No Mojang binary is stored in this repository."
+          if gh pr view "$BRANCH" >/dev/null 2>&1; then gh pr edit "$BRANCH" --body "$BODY"
+          else gh pr create --head "$BRANCH" --base "${{ github.event.repository.default_branch }}" --title "registry: new verified builds" --body "$BODY"; fi

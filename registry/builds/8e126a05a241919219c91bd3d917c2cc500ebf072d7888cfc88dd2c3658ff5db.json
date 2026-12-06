@@ -1,0 +1,2164 @@
+{
+  "availability": "available",
+  "discovered_at": "2026-12-06T16:28:25Z",
+  "executable": {
+    "file_name": "bedrock_server",
+    "sha256": "8e126a05a241919219c91bd3d917c2cc500ebf072d7888cfc88dd2c3658ff5db",
+    "size": 270123648
+  },
+  "identity": {
+    "architecture": "x86_64",
+    "archive_sha256": "ea7cb2409a8c3613f0fcd3a9dde3cbd02a59b5db27d9991a7f5f7eb293e0583e",
+    "build_id": "a128aa4d9ec9059725ffb648c7c799c81cbe2445",
+    "channel": "preview",
+    "executable_sha256": "8e126a05a241919219c91bd3d917c2cc500ebf072d7888cfc88dd2c3658ff5db",
+    "platform": "linux",
+    "version": "1.27.0.20"
+  },
+  "inspection": {
+    "architecture": "x86_64",
+    "build_id": "a128aa4d9ec9059725ffb648c7c799c81cbe2445",
+    "code_hash": {
+      "section": ".text",
+      "sha256": "b41bc94988019c19d191d7f3da6a1cff5fda8aa9f56d047770c5e71ae7c7bc2f"
+    },
+    "compiler_strings": [
+      "clang version 22.1.5 (https://github.com/llvm/llvm-project 5ea218a153f4d2f815b8244eab3e4b4ba5e00e6c)",
+      "GCC: (Debian 10.2.1-6) 10.2.1 20210110",
+      "Linker: LLD 22.1.5 (https://github.com/llvm/llvm-project 5ea218a153f4d2f815b8244eab3e4b4ba5e00e6c)"
+    ],
+    "dependencies": [
+      "ld-linux-x86-64.so.2",
+      "libc.so.6",
+      "libdl.so.2",
+      "libgcc_s.so.1",
+      "libm.so.6",
+      "libpthread.so.0",
+      "librt.so.1"
+    ],
+    "elf": {
+      "bind_now": false,
+      "df_1_pie": true,
+      "file_type": "dyn",
+      "gnu_stack_executable": false,
+      "has_debug_sections": false,
+      "has_relro_segment": true,
+      "has_symtab": false,
+      "interpreter": "/lib64/ld-linux-x86-64.so.2",
+      "machine": 62,
+      "os_abi": 0,
+      "rpath": null,
+      "runpath": null,
+      "soname": null
+    },
+    "endianness": "little",
+    "entry_point": 58941536,
+    "exports": [],
+    "file_sha256": "8e126a05a241919219c91bd3d917c2cc500ebf072d7888cfc88dd2c3658ff5db",
+    "file_size": 270123648,
+    "format": "elf64",
+    "imports": [
+      {
+        "library": null,
+        "name": "_Exit"
+      },
+      {
+        "library": null,
+        "name": "_ITM_deregisterTMCloneTable"
+      },
+      {
+        "library": null,
+        "name": "_ITM_registerTMCloneTable"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_DeleteException"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_GetIP"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_GetLanguageSpecificData"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_GetRegionStart"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_RaiseException"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_Resume"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_SetGR"
+      },
+      {
+        "library": null,
+        "name": "_Unwind_SetIP"
+      },
+      {
+        "library": null,
+        "name": "_ZTHN11ChunkSource17gPerfIsClientSideE"
+      },
+      {
+        "library": null,
+        "name": "__assert_fail"
+      },
+      {
+        "library": null,
+        "name": "__ctype_b_loc"
+      },
+      {
+        "library": null,
+        "name": "__ctype_get_mb_cur_max"
+      },
+      {
+        "library": null,
+        "name": "__ctype_tolower_loc"
+      },
+      {
+        "library": null,
+        "name": "__ctype_toupper_loc"
+      },
+      {
+        "library": null,
+        "name": "__cxa_atexit"
+      },
+      {
+        "library": null,
+        "name": "__cxa_finalize"
+      },
+      {
+        "library": null,
+        "name": "__cxa_thread_atexit_impl"
+      },
+      {
+        "library": null,
+        "name": "__errno_location"
+      },
+      {
+        "library": null,
+        "name": "__floattidf"
+      },
+      {
+        "library": null,
+        "name": "__fxstat"
+      },
+      {
+        "library": null,
+        "name": "__fxstat64"
+      },
+      {
+        "library": null,
+        "name": "__gmon_start__"
+      },
+      {
+        "library": null,
+        "name": "__isoc99_sscanf"
+      },
+      {
+        "library": null,
+        "name": "__libc_start_main"
+      },
+      {
+        "library": null,
+        "name": "__lxstat"
+      },
+      {
+        "library": null,
+        "name": "__overflow"
+      },
+      {
+        "library": null,
+        "name": "__tls_get_addr"
+      },
+      {
+        "library": null,
+        "name": "__udivti3"
+      },
+      {
+        "library": null,
+        "name": "__umodti3"
+      },
+      {
+        "library": null,
+        "name": "__xpg_basename"
+      },
+      {
+        "library": null,
+        "name": "__xpg_strerror_r"
+      },
+      {
+        "library": null,
+        "name": "__xstat"
+      },
+      {
+        "library": null,
+        "name": "__xstat64"
+      },
+      {
+        "library": null,
+        "name": "_exit"
+      },
+      {
+        "library": null,
+        "name": "abort"
+      },
+      {
+        "library": null,
+        "name": "accept"
+      },
+      {
+        "library": null,
+        "name": "accept4"
+      },
+      {
+        "library": null,
+        "name": "access"
+      },
+      {
+        "library": null,
+        "name": "acos"
+      },
+      {
+        "library": null,
+        "name": "acosf"
+      },
+      {
+        "library": null,
+        "name": "acosh"
+      },
+      {
+        "library": null,
+        "name": "aligned_alloc"
+      },
+      {
+        "library": null,
+        "name": "asin"
+      },
+      {
+        "library": null,
+        "name": "asinf"
+      },
+      {
+        "library": null,
+        "name": "asinh"
+      },
+      {
+        "library": null,
+        "name": "atan"
+      },
+      {
+        "library": null,
+        "name": "atan2"
+      },
+      {
+        "library": null,
+        "name": "atan2f"
+      },
+      {
+        "library": null,
+        "name": "atanf"
+      },
+      {
+        "library": null,
+        "name": "atanh"
+      },
+      {
+        "library": null,
+        "name": "atoi"
+      },
+      {
+        "library": null,
+        "name": "backtrace"
+      },
+      {
+        "library": null,
+        "name": "backtrace_symbols"
+      },
+      {
+        "library": null,
+        "name": "bcmp"
+      },
+      {
+        "library": null,
+        "name": "bind"
+      },
+      {
+        "library": null,
+        "name": "btowc"
+      },
+      {
+        "library": null,
+        "name": "calloc"
+      },
+      {
+        "library": null,
+        "name": "catclose"
+      },
+      {
+        "library": null,
+        "name": "catgets"
+      },
+      {
+        "library": null,
+        "name": "catopen"
+      },
+      {
+        "library": null,
+        "name": "cbrt"
+      },
+      {
+        "library": null,
+        "name": "cbrtf"
+      },
+      {
+        "library": null,
+        "name": "ceil"
+      },
+      {
+        "library": null,
+        "name": "ceilf"
+      },
+      {
+        "library": null,
+        "name": "chmod"
+      },
+      {
+        "library": null,
+        "name": "clearerr"
+      },
+      {
+        "library": null,
+        "name": "clock"
+      },
+      {
+        "library": null,
+        "name": "clock_gettime"
+      },
+      {
+        "library": null,
+        "name": "close"
+      },
+      {
+        "library": null,
+        "name": "closedir"
+      },
+      {
+        "library": null,
+        "name": "connect"
+      },
+      {
+        "library": null,
+        "name": "cos"
+      },
+      {
+        "library": null,
+        "name": "cosf"
+      },
+      {
+        "library": null,
+        "name": "cosh"
+      },
+      {
+        "library": null,
+        "name": "dlclose"
+      },
+      {
+        "library": null,
+        "name": "dlerror"
+      },
+      {
+        "library": null,
+        "name": "dlopen"
+      },
+      {
+        "library": null,
+        "name": "dlsym"
+      },
+      {
+        "library": null,
+        "name": "epoll_create"
+      },
+      {
+        "library": null,
+        "name": "epoll_create1"
+      },
+      {
+        "library": null,
+        "name": "epoll_ctl"
+      },
+      {
+        "library": null,
+        "name": "epoll_wait"
+      },
+      {
+        "library": null,
+        "name": "eventfd"
+      },
+      {
+        "library": null,
+        "name": "eventfd_write"
+      },
+      {
+        "library": null,
+        "name": "exit"
+      },
+      {
+        "library": null,
+        "name": "exp"
+      },
+      {
+        "library": null,
+        "name": "exp2"
+      },
+      {
+        "library": null,
+        "name": "exp2f"
+      },
+      {
+        "library": null,
+        "name": "expf"
+      },
+      {
+        "library": null,
+        "name": "explicit_bzero"
+      },
+      {
+        "library": null,
+        "name": "expm1"
+      },
+      {
+        "library": null,
+        "name": "fabs"
+      },
+      {
+        "library": null,
+        "name": "fchmod"
+      },
+      {
+        "library": null,
+        "name": "fclose"
+      },
+      {
+        "library": null,
+        "name": "fcntl"
+      },
+      {
+        "library": null,
+        "name": "fdopen"
+      },
+      {
+        "library": null,
+        "name": "feof"
+      },
+      {
+        "library": null,
+        "name": "ferror"
+      },
+      {
+        "library": null,
+        "name": "fflush"
+      },
+      {
+        "library": null,
+        "name": "fflush_unlocked"
+      },
+      {
+        "library": null,
+        "name": "fgets"
+      },
+      {
+        "library": null,
+        "name": "fileno"
+      },
+      {
+        "library": null,
+        "name": "flockfile"
+      },
+      {
+        "library": null,
+        "name": "floor"
+      },
+      {
+        "library": null,
+        "name": "floorf"
+      },
+      {
+        "library": null,
+        "name": "fmaf"
+      },
+      {
+        "library": null,
+        "name": "fmod"
+      },
+      {
+        "library": null,
+        "name": "fmodf"
+      },
+      {
+        "library": null,
+        "name": "fnmatch"
+      },
+      {
+        "library": null,
+        "name": "fopen"
+      },
+      {
+        "library": null,
+        "name": "fopen64"
+      },
+      {
+        "library": null,
+        "name": "fprintf"
+      },
+      {
+        "library": null,
+        "name": "fputc"
+      },
+      {
+        "library": null,
+        "name": "fputs"
+      },
+      {
+        "library": null,
+        "name": "fputwc"
+      },
+      {
+        "library": null,
+        "name": "fread"
+      },
+      {
+        "library": null,
+        "name": "free"
+      },
+      {
+        "library": null,
+        "name": "freeaddrinfo"
+      },
+      {
+        "library": null,
+        "name": "freeifaddrs"
+      },
+      {
+        "library": null,
+        "name": "freelocale"
+      },
+      {
+        "library": null,
+        "name": "frexp"
+      },
+      {
+        "library": null,
+        "name": "frexpl"
+      },
+      {
+        "library": null,
+        "name": "fseek"
+      },
+      {
+        "library": null,
+        "name": "fseeko"
+      },
+      {
+        "library": null,
+        "name": "fseeko64"
+      },
+      {
+        "library": null,
+        "name": "ftell"
+      },
+      {
+        "library": null,
+        "name": "ftello"
+      },
+      {
+        "library": null,
+        "name": "ftruncate"
+      },
+      {
+        "library": null,
+        "name": "funlockfile"
+      },
+      {
+        "library": null,
+        "name": "fwrite"
+      },
+      {
+        "library": null,
+        "name": "gai_strerror"
+      },
+      {
+        "library": null,
+        "name": "getaddrinfo"
+      },
+      {
+        "library": null,
+        "name": "getc"
+      },
+      {
+        "library": null,
+        "name": "getentropy"
+      },
+      {
+        "library": null,
+        "name": "getenv"
+      },
+      {
+        "library": null,
+        "name": "geteuid"
+      },
+      {
+        "library": null,
+        "name": "gethostbyname"
+      },
+      {
+        "library": null,
+        "name": "gethostname"
+      },
+      {
+        "library": null,
+        "name": "getifaddrs"
+      },
+      {
+        "library": null,
+        "name": "getnameinfo"
+      },
+      {
+        "library": null,
+        "name": "getpagesize"
+      },
+      {
+        "library": null,
+        "name": "getpeername"
+      },
+      {
+        "library": null,
+        "name": "getpid"
+      },
+      {
+        "library": null,
+        "name": "getpwuid_r"
+      },
+      {
+        "library": null,
+        "name": "getsockname"
+      },
+      {
+        "library": null,
+        "name": "getsockopt"
+      },
+      {
+        "library": null,
+        "name": "gettimeofday"
+      },
+      {
+        "library": null,
+        "name": "getwc"
+      },
+      {
+        "library": null,
+        "name": "gmtime_r"
+      },
+      {
+        "library": null,
+        "name": "hypot"
+      },
+      {
+        "library": null,
+        "name": "if_indextoname"
+      },
+      {
+        "library": null,
+        "name": "if_nametoindex"
+      },
+      {
+        "library": null,
+        "name": "in6addr_any"
+      },
+      {
+        "library": null,
+        "name": "in6addr_loopback"
+      },
+      {
+        "library": null,
+        "name": "inet_ntop"
+      },
+      {
+        "library": null,
+        "name": "inet_pton"
+      },
+      {
+        "library": null,
+        "name": "ioctl"
+      },
+      {
+        "library": null,
+        "name": "isalnum"
+      },
+      {
+        "library": null,
+        "name": "isspace"
+      },
+      {
+        "library": null,
+        "name": "iswalpha_l"
+      },
+      {
+        "library": null,
+        "name": "iswblank_l"
+      },
+      {
+        "library": null,
+        "name": "iswcntrl_l"
+      },
+      {
+        "library": null,
+        "name": "iswdigit_l"
+      },
+      {
+        "library": null,
+        "name": "iswlower_l"
+      },
+      {
+        "library": null,
+        "name": "iswprint_l"
+      },
+      {
+        "library": null,
+        "name": "iswpunct_l"
+      },
+      {
+        "library": null,
+        "name": "iswspace_l"
+      },
+      {
+        "library": null,
+        "name": "iswupper_l"
+      },
+      {
+        "library": null,
+        "name": "iswxdigit_l"
+      },
+      {
+        "library": null,
+        "name": "ldexp"
+      },
+      {
+        "library": null,
+        "name": "ldexpf"
+      },
+      {
+        "library": null,
+        "name": "ldexpl"
+      },
+      {
+        "library": null,
+        "name": "ldiv"
+      },
+      {
+        "library": null,
+        "name": "listen"
+      },
+      {
+        "library": null,
+        "name": "llround"
+      },
+      {
+        "library": null,
+        "name": "localeconv"
+      },
+      {
+        "library": null,
+        "name": "localtime_r"
+      },
+      {
+        "library": null,
+        "name": "log"
+      },
+      {
+        "library": null,
+        "name": "log10"
+      },
+      {
+        "library": null,
+        "name": "log1p"
+      },
+      {
+        "library": null,
+        "name": "log2"
+      },
+      {
+        "library": null,
+        "name": "logf"
+      },
+      {
+        "library": null,
+        "name": "lrint"
+      },
+      {
+        "library": null,
+        "name": "lseek64"
+      },
+      {
+        "library": null,
+        "name": "madvise"
+      },
+      {
+        "library": null,
+        "name": "malloc"
+      },
+      {
+        "library": null,
+        "name": "malloc_usable_size"
+      },
+      {
+        "library": null,
+        "name": "mbrtowc"
+      },
+      {
+        "library": null,
+        "name": "mbsnrtowcs"
+      },
+      {
+        "library": null,
+        "name": "mbsrtowcs"
+      },
+      {
+        "library": null,
+        "name": "mbtowc"
+      },
+      {
+        "library": null,
+        "name": "memchr"
+      },
+      {
+        "library": null,
+        "name": "memcmp"
+      },
+      {
+        "library": null,
+        "name": "memcpy"
+      },
+      {
+        "library": null,
+        "name": "memmove"
+      },
+      {
+        "library": null,
+        "name": "memrchr"
+      },
+      {
+        "library": null,
+        "name": "memset"
+      },
+      {
+        "library": null,
+        "name": "mkdir"
+      },
+      {
+        "library": null,
+        "name": "mktime"
+      },
+      {
+        "library": null,
+        "name": "mlock"
+      },
+      {
+        "library": null,
+        "name": "mmap"
+      },
+      {
+        "library": null,
+        "name": "modf"
+      },
+      {
+        "library": null,
+        "name": "modff"
+      },
+      {
+        "library": null,
+        "name": "mprotect"
+      },
+      {
+        "library": null,
+        "name": "munmap"
+      },
+      {
+        "library": null,
+        "name": "nan"
+      },
+      {
+        "library": null,
+        "name": "nanf"
+      },
+      {
+        "library": null,
+        "name": "nanosleep"
+      },
+      {
+        "library": null,
+        "name": "nearbyintf"
+      },
+      {
+        "library": null,
+        "name": "newlocale"
+      },
+      {
+        "library": null,
+        "name": "nextafter"
+      },
+      {
+        "library": null,
+        "name": "nextafterf"
+      },
+      {
+        "library": null,
+        "name": "open"
+      },
+      {
+        "library": null,
+        "name": "open64"
+      },
+      {
+        "library": null,
+        "name": "opendir"
+      },
+      {
+        "library": null,
+        "name": "pause"
+      },
+      {
+        "library": null,
+        "name": "pipe"
+      },
+      {
+        "library": null,
+        "name": "poll"
+      },
+      {
+        "library": null,
+        "name": "posix_memalign"
+      },
+      {
+        "library": null,
+        "name": "pow"
+      },
+      {
+        "library": null,
+        "name": "powf"
+      },
+      {
+        "library": null,
+        "name": "prctl"
+      },
+      {
+        "library": null,
+        "name": "printf"
+      },
+      {
+        "library": null,
+        "name": "pthread_attr_destroy"
+      },
+      {
+        "library": null,
+        "name": "pthread_attr_init"
+      },
+      {
+        "library": null,
+        "name": "pthread_attr_setdetachstate"
+      },
+      {
+        "library": null,
+        "name": "pthread_attr_setschedparam"
+      },
+      {
+        "library": null,
+        "name": "pthread_attr_setstacksize"
+      },
+      {
+        "library": null,
+        "name": "pthread_cond_broadcast"
+      },
+      {
+        "library": null,
+        "name": "pthread_cond_destroy"
+      },
+      {
+        "library": null,
+        "name": "pthread_cond_init"
+      },
+      {
+        "library": null,
+        "name": "pthread_cond_signal"
+      },
+      {
+        "library": null,
+        "name": "pthread_cond_timedwait"
+      },
+      {
+        "library": null,
+        "name": "pthread_cond_wait"
+      },
+      {
+        "library": null,
+        "name": "pthread_condattr_destroy"
+      },
+      {
+        "library": null,
+        "name": "pthread_condattr_init"
+      },
+      {
+        "library": null,
+        "name": "pthread_condattr_setclock"
+      },
+      {
+        "library": null,
+        "name": "pthread_create"
+      },
+      {
+        "library": null,
+        "name": "pthread_detach"
+      },
+      {
+        "library": null,
+        "name": "pthread_exit"
+      },
+      {
+        "library": null,
+        "name": "pthread_getschedparam"
+      },
+      {
+        "library": null,
+        "name": "pthread_getspecific"
+      },
+      {
+        "library": null,
+        "name": "pthread_join"
+      },
+      {
+        "library": null,
+        "name": "pthread_key_create"
+      },
+      {
+        "library": null,
+        "name": "pthread_key_delete"
+      },
+      {
+        "library": null,
+        "name": "pthread_kill"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutex_destroy"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutex_init"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutex_lock"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutex_trylock"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutex_unlock"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutexattr_destroy"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutexattr_init"
+      },
+      {
+        "library": null,
+        "name": "pthread_mutexattr_settype"
+      },
+      {
+        "library": null,
+        "name": "pthread_once"
+      },
+      {
+        "library": null,
+        "name": "pthread_rwlock_destroy"
+      },
+      {
+        "library": null,
+        "name": "pthread_rwlock_init"
+      },
+      {
+        "library": null,
+        "name": "pthread_rwlock_rdlock"
+      },
+      {
+        "library": null,
+        "name": "pthread_rwlock_unlock"
+      },
+      {
+        "library": null,
+        "name": "pthread_rwlock_wrlock"
+      },
+      {
+        "library": null,
+        "name": "pthread_self"
+      },
+      {
+        "library": null,
+        "name": "pthread_setname_np"
+      },
+      {
+        "library": null,
+        "name": "pthread_setschedparam"
+      },
+      {
+        "library": null,
+        "name": "pthread_setspecific"
+      },
+      {
+        "library": null,
+        "name": "pthread_sigmask"
+      },
+      {
+        "library": null,
+        "name": "qsort"
+      },
+      {
+        "library": null,
+        "name": "rand"
+      },
+      {
+        "library": null,
+        "name": "read"
+      },
+      {
+        "library": null,
+        "name": "readdir"
+      },
+      {
+        "library": null,
+        "name": "readdir64"
+      },
+      {
+        "library": null,
+        "name": "readlink"
+      },
+      {
+        "library": null,
+        "name": "realloc"
+      },
+      {
+        "library": null,
+        "name": "reallocarray"
+      },
+      {
+        "library": null,
+        "name": "realpath"
+      },
+      {
+        "library": null,
+        "name": "recv"
+      },
+      {
+        "library": null,
+        "name": "recvfrom"
+      },
+      {
+        "library": null,
+        "name": "recvmmsg"
+      },
+      {
+        "library": null,
+        "name": "recvmsg"
+      },
+      {
+        "library": null,
+        "name": "remove"
+      },
+      {
+        "library": null,
+        "name": "rename"
+      },
+      {
+        "library": null,
+        "name": "rmdir"
+      },
+      {
+        "library": null,
+        "name": "round"
+      },
+      {
+        "library": null,
+        "name": "roundf"
+      },
+      {
+        "library": null,
+        "name": "sched_get_priority_max"
+      },
+      {
+        "library": null,
+        "name": "sched_get_priority_min"
+      },
+      {
+        "library": null,
+        "name": "sched_yield"
+      },
+      {
+        "library": null,
+        "name": "secure_getenv"
+      },
+      {
+        "library": null,
+        "name": "select"
+      },
+      {
+        "library": null,
+        "name": "send"
+      },
+      {
+        "library": null,
+        "name": "sendmmsg"
+      },
+      {
+        "library": null,
+        "name": "sendmsg"
+      },
+      {
+        "library": null,
+        "name": "sendto"
+      },
+      {
+        "library": null,
+        "name": "setbuf"
+      },
+      {
+        "library": null,
+        "name": "setlocale"
+      },
+      {
+        "library": null,
+        "name": "setrlimit"
+      },
+      {
+        "library": null,
+        "name": "setsockopt"
+      },
+      {
+        "library": null,
+        "name": "setvbuf"
+      },
+      {
+        "library": null,
+        "name": "shmat"
+      },
+      {
+        "library": null,
+        "name": "shmdt"
+      },
+      {
+        "library": null,
+        "name": "shmget"
+      },
+      {
+        "library": null,
+        "name": "shutdown"
+      },
+      {
+        "library": null,
+        "name": "sigaction"
+      },
+      {
+        "library": null,
+        "name": "sigaddset"
+      },
+      {
+        "library": null,
+        "name": "sigemptyset"
+      },
+      {
+        "library": null,
+        "name": "sigfillset"
+      },
+      {
+        "library": null,
+        "name": "signal"
+      },
+      {
+        "library": null,
+        "name": "sin"
+      },
+      {
+        "library": null,
+        "name": "sinf"
+      },
+      {
+        "library": null,
+        "name": "sinh"
+      },
+      {
+        "library": null,
+        "name": "snprintf"
+      },
+      {
+        "library": null,
+        "name": "socket"
+      },
+      {
+        "library": null,
+        "name": "sprintf"
+      },
+      {
+        "library": null,
+        "name": "sqrt"
+      },
+      {
+        "library": null,
+        "name": "sqrtf"
+      },
+      {
+        "library": null,
+        "name": "srand"
+      },
+      {
+        "library": null,
+        "name": "statvfs"
+      },
+      {
+        "library": null,
+        "name": "stderr"
+      },
+      {
+        "library": null,
+        "name": "stdin"
+      },
+      {
+        "library": null,
+        "name": "stdout"
+      },
+      {
+        "library": null,
+        "name": "strcasecmp"
+      },
+      {
+        "library": null,
+        "name": "strcat"
+      },
+      {
+        "library": null,
+        "name": "strchr"
+      },
+      {
+        "library": null,
+        "name": "strcmp"
+      },
+      {
+        "library": null,
+        "name": "strcoll_l"
+      },
+      {
+        "library": null,
+        "name": "strcpy"
+      },
+      {
+        "library": null,
+        "name": "strcspn"
+      },
+      {
+        "library": null,
+        "name": "strdup"
+      },
+      {
+        "library": null,
+        "name": "strerror"
+      },
+      {
+        "library": null,
+        "name": "strerror_r"
+      },
+      {
+        "library": null,
+        "name": "strftime"
+      },
+      {
+        "library": null,
+        "name": "strftime_l"
+      },
+      {
+        "library": null,
+        "name": "strlen"
+      },
+      {
+        "library": null,
+        "name": "strncat"
+      },
+      {
+        "library": null,
+        "name": "strncmp"
+      },
+      {
+        "library": null,
+        "name": "strncpy"
+      },
+      {
+        "library": null,
+        "name": "strnlen"
+      },
+      {
+        "library": null,
+        "name": "strpbrk"
+      },
+      {
+        "library": null,
+        "name": "strrchr"
+      },
+      {
+        "library": null,
+        "name": "strspn"
+      },
+      {
+        "library": null,
+        "name": "strstr"
+      },
+      {
+        "library": null,
+        "name": "strtod"
+      },
+      {
+        "library": null,
+        "name": "strtod_l"
+      },
+      {
+        "library": null,
+        "name": "strtof"
+      },
+      {
+        "library": null,
+        "name": "strtof_l"
+      },
+      {
+        "library": null,
+        "name": "strtol"
+      },
+      {
+        "library": null,
+        "name": "strtold"
+      },
+      {
+        "library": null,
+        "name": "strtold_l"
+      },
+      {
+        "library": null,
+        "name": "strtoll"
+      },
+      {
+        "library": null,
+        "name": "strtoul"
+      },
+      {
+        "library": null,
+        "name": "strtoull"
+      },
+      {
+        "library": null,
+        "name": "strxfrm_l"
+      },
+      {
+        "library": null,
+        "name": "swprintf"
+      },
+      {
+        "library": null,
+        "name": "syscall"
+      },
+      {
+        "library": null,
+        "name": "sysconf"
+      },
+      {
+        "library": null,
+        "name": "sysinfo"
+      },
+      {
+        "library": null,
+        "name": "tan"
+      },
+      {
+        "library": null,
+        "name": "tanh"
+      },
+      {
+        "library": null,
+        "name": "time"
+      },
+      {
+        "library": null,
+        "name": "timerfd_create"
+      },
+      {
+        "library": null,
+        "name": "timerfd_settime"
+      },
+      {
+        "library": null,
+        "name": "tolower"
+      },
+      {
+        "library": null,
+        "name": "tolower_l"
+      },
+      {
+        "library": null,
+        "name": "toupper_l"
+      },
+      {
+        "library": null,
+        "name": "towlower_l"
+      },
+      {
+        "library": null,
+        "name": "towupper_l"
+      },
+      {
+        "library": null,
+        "name": "trunc"
+      },
+      {
+        "library": null,
+        "name": "truncf"
+      },
+      {
+        "library": null,
+        "name": "uname"
+      },
+      {
+        "library": null,
+        "name": "ungetc"
+      },
+      {
+        "library": null,
+        "name": "ungetwc"
+      },
+      {
+        "library": null,
+        "name": "unlink"
+      },
+      {
+        "library": null,
+        "name": "uselocale"
+      },
+      {
+        "library": null,
+        "name": "utime"
+      },
+      {
+        "library": null,
+        "name": "vasprintf"
+      },
+      {
+        "library": null,
+        "name": "vfprintf"
+      },
+      {
+        "library": null,
+        "name": "vsnprintf"
+      },
+      {
+        "library": null,
+        "name": "wcrtomb"
+      },
+      {
+        "library": null,
+        "name": "wcscoll_l"
+      },
+      {
+        "library": null,
+        "name": "wcslen"
+      },
+      {
+        "library": null,
+        "name": "wcsnrtombs"
+      },
+      {
+        "library": null,
+        "name": "wcstod"
+      },
+      {
+        "library": null,
+        "name": "wcstof"
+      },
+      {
+        "library": null,
+        "name": "wcstol"
+      },
+      {
+        "library": null,
+        "name": "wcstold"
+      },
+      {
+        "library": null,
+        "name": "wcstoll"
+      },
+      {
+        "library": null,
+        "name": "wcstoul"
+      },
+      {
+        "library": null,
+        "name": "wcstoull"
+      },
+      {
+        "library": null,
+        "name": "wcsxfrm_l"
+      },
+      {
+        "library": null,
+        "name": "wctob"
+      },
+      {
+        "library": null,
+        "name": "wmemchr"
+      },
+      {
+        "library": null,
+        "name": "wmemcmp"
+      },
+      {
+        "library": null,
+        "name": "write"
+      }
+    ],
+    "inferences": [
+      {
+        "basis": "e_type=dyn, DF_1_PIE=true, PT_INTERP=true",
+        "confidence": "high",
+        "key": "pie",
+        "value": "true"
+      },
+      {
+        "basis": "has .symtab=false; has .debug_* sections=false",
+        "confidence": "high",
+        "key": "stripped",
+        "value": "true"
+      },
+      {
+        "basis": ".comment contains \"clang version 22.1.5 (https://github.com/llvm/llvm-project 5ea218a153f4d2f815b8244eab3e4b4ba5e00e6c)\"",
+        "confidence": "medium",
+        "key": "compiler",
+        "value": "clang"
+      }
+    ],
+    "inspector": "bedrock-data-inspect 0.0.1",
+    "pe": null,
+    "relocations": {
+      "sections": [
+        {
+          "entries": 568280,
+          "name": ".rela.dyn"
+        },
+        {
+          "entries": 366,
+          "name": ".rela.plt"
+        }
+      ],
+      "total_entries": 568646
+    },
+    "schema_version": 1,
+    "sections": [
+      {
+        "address": 736,
+        "file_offset": 736,
+        "flags": 2,
+        "kind": "readonlydata",
+        "name": ".interp",
+        "section_type": 1,
+        "sha256": "9097c98ea70f6f3b01d50145eb72bf55ad1f4e9713bccf27bd6405d6254eed00",
+        "size": 28
+      },
+      {
+        "address": 764,
+        "file_offset": 764,
+        "flags": 2,
+        "kind": "note",
+        "name": ".note.ABI-tag",
+        "section_type": 7,
+        "sha256": "6e48317ad93a8ac2dc04321465ede06d1274543fc8ab172e68171a9d684bb313",
+        "size": 32
+      },
+      {
+        "address": 796,
+        "file_offset": 796,
+        "flags": 2,
+        "kind": "note",
+        "name": ".note.gnu.build-id",
+        "section_type": 7,
+        "sha256": "845724b4a925665fbcdf66facedf2bc89800f98e90f1702b1edad1520159465d",
+        "size": 36
+      },
+      {
+        "address": 832,
+        "file_offset": 832,
+        "flags": 2,
+        "kind": "metadata",
+        "name": ".dynsym",
+        "section_type": 11,
+        "sha256": "4c2f77f8910450eb4741ece6432c3eb8352488331cc01a3a88a80ab675d1e5e6",
+        "size": 9504
+      },
+      {
+        "address": 10336,
+        "file_offset": 10336,
+        "flags": 2,
+        "kind": "elf(1879048191)",
+        "name": ".gnu.version",
+        "section_type": 1879048191,
+        "sha256": "511036e81602bff762951b7f2e77ef28e904c0788ee5e8263d1dfc85df0f585d",
+        "size": 792
+      },
+      {
+        "address": 11128,
+        "file_offset": 11128,
+        "flags": 2,
+        "kind": "elf(1879048190)",
+        "name": ".gnu.version_r",
+        "section_type": 1879048190,
+        "sha256": "0dc204418f475ff7c42fef22766e296392c402d4dd7569f8b8cb3bf471eb5a89",
+        "size": 464
+      },
+      {
+        "address": 11592,
+        "file_offset": 11592,
+        "flags": 2,
+        "kind": "elf(1879048182)",
+        "name": ".gnu.hash",
+        "section_type": 1879048182,
+        "sha256": "07dfd07945fcc8e4ea7376d15c8b3aa06b76f7459d0879e35cb87143b1211946",
+        "size": 28
+      },
+      {
+        "address": 11620,
+        "file_offset": 11620,
+        "flags": 2,
+        "kind": "metadata",
+        "name": ".dynstr",
+        "section_type": 3,
+        "sha256": "0dd549629e7aa8d63f8243b7aaa026959ad2f38358dce367c6d3d1db860d67d7",
+        "size": 4339
+      },
+      {
+        "address": 15960,
+        "file_offset": 15960,
+        "flags": 2,
+        "kind": "metadata",
+        "name": ".rela.dyn",
+        "section_type": 4,
+        "sha256": "19330d2497cf450067638d9f0bcef5dde06edc607b7207d0d71487bf4875b3ae",
+        "size": 13638720
+      },
+      {
+        "address": 13654680,
+        "file_offset": 13654680,
+        "flags": 66,
+        "kind": "metadata",
+        "name": ".rela.plt",
+        "section_type": 4,
+        "sha256": "7d4067c01fe162f5f8ce41587031612fd13170e4f81dec3e8a06aa2001ac86f1",
+        "size": 8784
+      },
+      {
+        "address": 13663488,
+        "file_offset": 13663488,
+        "flags": 50,
+        "kind": "readonlystring",
+        "name": ".rodata",
+        "section_type": 1,
+        "sha256": "7afe00d059a4a71c0f08315866de56e213af97b1161e5c19a90f4bf96c801c32",
+        "size": 4786872
+      },
+      {
+        "address": 18450360,
+        "file_offset": 18450360,
+        "flags": 2,
+        "kind": "readonlydata",
+        "name": ".gcc_except_table",
+        "section_type": 1,
+        "sha256": "870153cbedcdbca2c7609e4e8d51e0ec637b6453dca8652d268ce34bad677549",
+        "size": 10049224
+      },
+      {
+        "address": 28499584,
+        "file_offset": 28499584,
+        "flags": 2,
+        "kind": "readonlydata",
+        "name": ".eh_frame_hdr",
+        "section_type": 1,
+        "sha256": "453a7bfbdb385cf27b2ca14185d7b664cf324fe3bca2eb77bc033ee7d92f0f52",
+        "size": 4756668
+      },
+      {
+        "address": 33256256,
+        "file_offset": 33256256,
+        "flags": 2,
+        "kind": "readonlydata",
+        "name": ".eh_frame",
+        "section_type": 1,
+        "sha256": "cc8cba4d69bb3f6275d6ffcca4a8598a974d094b4a1a6e703046120909e2e06a",
+        "size": 25681160
+      },
+      {
+        "address": 58941536,
+        "file_offset": 58937440,
+        "flags": 6,
+        "kind": "text",
+        "name": ".text",
+        "section_type": 1,
+        "sha256": "b41bc94988019c19d191d7f3da6a1cff5fda8aa9f56d047770c5e71ae7c7bc2f",
+        "size": 204986164
+      },
+      {
+        "address": 263927700,
+        "file_offset": 263923604,
+        "flags": 6,
+        "kind": "text",
+        "name": ".init",
+        "section_type": 1,
+        "sha256": "467b6519ab64afbaa38f81a53d97c5c374111307ad0afc701d0f2e53943f20be",
+        "size": 23
+      },
+      {
+        "address": 263927724,
+        "file_offset": 263923628,
+        "flags": 6,
+        "kind": "text",
+        "name": ".fini",
+        "section_type": 1,
+        "sha256": "66e6f54550612182b4ad78f30b140dd08318b968db3878de2db65fef87dc04d7",
+        "size": 9
+      },
+      {
+        "address": 263927744,
+        "file_offset": 263923648,
+        "flags": 6,
+        "kind": "text",
+        "name": "__lcxx_override",
+        "section_type": 1,
+        "sha256": "c483b877a87da5e003b87f5404c00eaeca0d8d419a8a9b2458e8e7bde7736786",
+        "size": 277
+      },
+      {
+        "address": 263928022,
+        "file_offset": 263923926,
+        "flags": 6,
+        "kind": "text",
+        "name": "malloc_hook",
+        "section_type": 1,
+        "sha256": "a699ed64755063852d84241b12570368a908159275d7ade83c8c97703465fa34",
+        "size": 567
+      },
+      {
+        "address": 263928592,
+        "file_offset": 263924496,
+        "flags": 6,
+        "kind": "text",
+        "name": ".plt",
+        "section_type": 1,
+        "sha256": "e4a359c0b7fed0eabc2fd74cc0712f0c05aa874a2883dad2ffb1778de99d78bd",
+        "size": 5872
+      },
+      {
+        "address": 263934464,
+        "file_offset": null,
+        "flags": 1027,
+        "kind": "uninitializedtls",
+        "name": ".tbss",
+        "section_type": 8,
+        "sha256": null,
+        "size": 6121
+      },
+      {
+        "address": 263938560,
+        "file_offset": 263930368,
+        "flags": 3,
+        "kind": "elf(15)",
+        "name": ".fini_array",
+        "section_type": 15,
+        "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+        "size": 8
+      },
+      {
+        "address": 263938568,
+        "file_offset": 263930376,
+        "flags": 3,
+        "kind": "elf(14)",
+        "name": ".init_array",
+        "section_type": 14,
+        "sha256": "66e2a15ca6a313f3382bcb3551233c39f76b9d3c9d71f478c7ba0a4629dcc035",
+        "size": 9712
+      },
+      {
+        "address": 263948288,
+        "file_offset": 263940096,
+        "flags": 3,
+        "kind": "data",
+        "name": ".data.rel.ro",
+        "section_type": 1,
+        "sha256": "669348f9279f5be179615c432646361f70122f5f7655d10a3f26853d5c8221df",
+        "size": 6017240
+      },
+      {
+        "address": 269965528,
+        "file_offset": 269957336,
+        "flags": 3,
+        "kind": "metadata",
+        "name": ".dynamic",
+        "section_type": 6,
+        "sha256": "112751b58d017f90f8f8985a6c7c7ad7509b50148cb5047f366c98a894708f8f",
+        "size": 512
+      },
+      {
+        "address": 269966040,
+        "file_offset": 269957848,
+        "flags": 3,
+        "kind": "data",
+        "name": ".got",
+        "section_type": 1,
+        "sha256": "334e61fade598d87a35822d34aaa6adec70d9edb5a441ea134552eeb2afd813e",
+        "size": 688
+      },
+      {
+        "address": 269966728,
+        "file_offset": null,
+        "flags": 3,
+        "kind": "uninitializeddata",
+        "name": ".relro_padding",
+        "section_type": 8,
+        "sha256": null,
+        "size": 632
+      },
+      {
+        "address": 269970832,
+        "file_offset": 269958544,
+        "flags": 2097155,
+        "kind": "data",
+        "name": ".data",
+        "section_type": 1,
+        "sha256": "842d4d3cd70d67d824154642175cfa70fff2f7e2f4de30195fb9e7b62ad6fb39",
+        "size": 159288
+      },
+      {
+        "address": 270130120,
+        "file_offset": 270117832,
+        "flags": 3,
+        "kind": "data",
+        "name": ".tm_clone_table",
+        "section_type": 1,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size": 0
+      },
+      {
+        "address": 270130120,
+        "file_offset": 270117832,
+        "flags": 3,
+        "kind": "data",
+        "name": ".got.plt",
+        "section_type": 1,
+        "sha256": "e3b98d0c261223fd6beecb70b163795d5f1b7b53817ec399a019cc3f7e2cdee4",
+        "size": 2952
+      },
+      {
+        "address": 270133120,
+        "file_offset": null,
+        "flags": 2097155,
+        "kind": "uninitializeddata",
+        "name": ".bss",
+        "section_type": 8,
+        "sha256": null,
+        "size": 2694889
+      },
+      {
+        "address": 0,
+        "file_offset": 270120784,
+        "flags": 48,
+        "kind": "otherstring",
+        "name": ".comment",
+        "section_type": 1,
+        "sha256": "0b9d5b2ec03f4028541b5032903d006c61f734b33b83ab4117900a439a0e456d",
+        "size": 240
+      },
+      {
+        "address": 0,
+        "file_offset": 270121024,
+        "flags": 0,
+        "kind": "metadata",
+        "name": ".shstrtab",
+        "section_type": 3,
+        "sha256": "7dcc40d68a8379a2de153939c294850cc282c06a81f1427b84a44bcd10eb3c59",
+        "size": 354
+      },
+      {
+        "address": 0,
+        "file_offset": 270121380,
+        "flags": 0,
+        "kind": "other",
+        "name": ".gnu_debuglink",
+        "section_type": 1,
+        "sha256": "4489b50005f64c75ac568b4258ac34c458a98551d802b0ba27c98a72c9a5d326",
+        "size": 28
+      }
+    ],
+    "segments": [
+      {
+        "file_offset": 64,
+        "file_size": 672,
+        "flags": "R--",
+        "kind": "PHDR",
+        "memory_size": 672,
+        "virtual_address": 64
+      },
+      {
+        "file_offset": 736,
+        "file_size": 28,
+        "flags": "R--",
+        "kind": "INTERP",
+        "memory_size": 28,
+        "virtual_address": 736
+      },
+      {
+        "file_offset": 0,
+        "file_size": 58937416,
+        "flags": "R--",
+        "kind": "LOAD",
+        "memory_size": 58937416,
+        "virtual_address": 0
+      },
+      {
+        "file_offset": 58937440,
+        "file_size": 204992928,
+        "flags": "R-X",
+        "kind": "LOAD",
+        "memory_size": 204992928,
+        "virtual_address": 58941536
+      },
+      {
+        "file_offset": 263930368,
+        "file_size": 6028168,
+        "flags": "RW-",
+        "kind": "LOAD",
+        "memory_size": 6028800,
+        "virtual_address": 263938560
+      },
+      {
+        "file_offset": 269958544,
+        "file_size": 162240,
+        "flags": "RW-",
+        "kind": "LOAD",
+        "memory_size": 2857177,
+        "virtual_address": 269970832
+      },
+      {
+        "file_offset": 263930368,
+        "file_size": 0,
+        "flags": "R--",
+        "kind": "TLS",
+        "memory_size": 6121,
+        "virtual_address": 263934464
+      },
+      {
+        "file_offset": 269957336,
+        "file_size": 512,
+        "flags": "RW-",
+        "kind": "DYNAMIC",
+        "memory_size": 512,
+        "virtual_address": 269965528
+      },
+      {
+        "file_offset": 263930368,
+        "file_size": 6028168,
+        "flags": "R--",
+        "kind": "GNU_RELRO",
+        "memory_size": 6028800,
+        "virtual_address": 263938560
+      },
+      {
+        "file_offset": 28499584,
+        "file_size": 4756668,
+        "flags": "R--",
+        "kind": "GNU_EH_FRAME",
+        "memory_size": 4756668,
+        "virtual_address": 28499584
+      },
+      {
+        "file_offset": 0,
+        "file_size": 0,
+        "flags": "RW-",
+        "kind": "GNU_STACK",
+        "memory_size": 0,
+        "virtual_address": 0
+      },
+      {
+        "file_offset": 764,
+        "file_size": 68,
+        "flags": "R--",
+        "kind": "NOTE",
+        "memory_size": 68,
+        "virtual_address": 764
+      }
+    ]
+  },
+  "kind": "build",
+  "package": {
+    "etag": "\"0x8DF5094C7E0279B\"",
+    "hashes": [
+      {
+        "algorithm": "sha256",
+        "origin": "computed_by_rustone",
+        "value": "ea7cb2409a8c3613f0fcd3a9dde3cbd02a59b5db27d9991a7f5f7eb293e0583e"
+      },
+      {
+        "algorithm": "md5",
+        "origin": "published_by_source",
+        "value": "8262b6cbcc0720c011fdbeaf47c7cbdb"
+      }
+    ],
+    "last_modified": "Wed, 02 Dec 2026 16:53:24 GMT",
+    "size": 103160748
+  },
+  "published_at": null,
+  "recorded_at": "2026-12-06T16:28:45Z",
+  "recorded_by": "bedrock-data 0.0.1",
+  "schema_version": 1,
+  "signature": {
+    "reason": "no signing key configured",
+    "status": "unsigned"
+  },
+  "source": {
+    "provenance": [
+      {
+        "kind": "official_source",
+        "note": "undocumented JSON endpoint behind the minecraft.net Bedrock download page; not a published API and may change without notice. Architecture is not stated by the endpoint: x86_64 is inferred from the official download type.",
+        "observed_at": "2026-12-06T16:28:24Z",
+        "source_id": "minecraft-services-download-links",
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links"
+      },
+      {
+        "kind": "computed",
+        "note": "archive and executable hashes computed by Rustone from the downloaded bytes",
+        "observed_at": "2026-12-06T16:28:45Z",
+        "source_id": "bedrock-data-download",
+        "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.20.zip"
+      }
+    ],
+    "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.20.zip"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "builds": [
+    {
+      "architecture": "x86_64",
+      "channel": "release",
+      "executable_sha256": "dba89ef48dfd54b26ecaaff2554bfb0f06008a37a1645285c42d2fd62f409887",
+      "platform": "linux"
+    },
+    {
+      "architecture": "x86_64",
+      "channel": "release",
+      "executable_sha256": "3ced9e27c540849661fd7d56f4169a493e91a01096fb5b1e3cb9bb7da2277c16",
+      "platform": "windows"
+    }
+  ],
+  "schema_version": 1,
+  "sightings": [
+    {
+      "architecture": "x86_64",
+      "availability": "available",
+      "channel": "release",
+      "discovered_at": "2026-12-06T16:28:24Z",
+      "etag": "\"0x8DF45BACD849D32\"",
+      "http_status": 200,
+      "last_modified": "Wed, 18 Nov 2026 21:27:52 GMT",
+      "platform": "linux",
+      "provenance": {
+        "kind": "official_source",
+        "note": "undocumented JSON endpoint behind the minecraft.net Bedrock download page; not a published API and may change without notice. Architecture is not stated by the endpoint: x86_64 is inferred from the official download type.",
+        "observed_at": "2026-12-06T16:28:24Z",
+        "source_id": "minecraft-services-download-links",
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links"
+      },
+      "published_md5": "c7e43c8b43afb98c3b0faf82666364dc",
+      "published_size": 98095547,
+      "republished": false,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.66.1.zip"
+    },
+    {
+      "architecture": "x86_64",
+      "availability": "available",
+      "channel": "release",
+      "discovered_at": "2026-12-06T16:28:24Z",
+      "etag": "\"0x8DF45BB666B07E4\"",
+      "http_status": 200,
+      "last_modified": "Wed, 18 Nov 2026 21:32:08 GMT",
+      "platform": "windows",
+      "provenance": {
+        "kind": "official_source",
+        "note": "undocumented JSON endpoint behind the minecraft.net Bedrock download page; not a published API and may change without notice. Architecture is not stated by the endpoint: x86_64 is inferred from the official download type.",
+        "observed_at": "2026-12-06T16:28:24Z",
+        "source_id": "minecraft-services-download-links",
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links"
+      },
+      "published_md5": "556aae07eadafb13588ab8bbba48d2f9",
+      "published_size": 88757286,
+      "republished": false,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.66.1.zip"
+    }
+  ],
+  "version": "1.26.66.1"
+}

@@ -1,0 +1,2566 @@
+{
+  "availability": "available",
+  "discovered_at": "2026-12-06T16:28:24Z",
+  "executable": {
+    "file_name": "bedrock_server.exe",
+    "sha256": "3ced9e27c540849661fd7d56f4169a493e91a01096fb5b1e3cb9bb7da2277c16",
+    "size": 232650096
+  },
+  "identity": {
+    "architecture": "x86_64",
+    "archive_sha256": "29b3fa28cc509cc11034f42d6be5e979263f7984f06fb465b4c42e3102e1d6ff",
+    "build_id": "55601369814726cb4c4c44205044422e-1",
+    "channel": "release",
+    "executable_sha256": "3ced9e27c540849661fd7d56f4169a493e91a01096fb5b1e3cb9bb7da2277c16",
+    "platform": "windows",
+    "version": "1.26.66.1"
+  },
+  "inspection": {
+    "architecture": "x86_64",
+    "build_id": "55601369814726cb4c4c44205044422e-1",
+    "code_hash": {
+      "section": ".text",
+      "sha256": "bd1b8557b8a62b3e02bed4567c69aa15df1d46370b95dd08d335de21a108e83d"
+    },
+    "compiler_strings": [],
+    "dependencies": [
+      "api-ms-win-core-com-l1-1-0.dll",
+      "api-ms-win-core-console-l1-1-0.dll",
+      "api-ms-win-core-console-l2-1-0.dll",
+      "api-ms-win-core-debug-l1-1-0.dll",
+      "api-ms-win-core-errorhandling-l1-1-0.dll",
+      "api-ms-win-core-fibers-l2-1-0.dll",
+      "api-ms-win-core-file-l1-1-0.dll",
+      "api-ms-win-core-file-l1-2-0.dll",
+      "api-ms-win-core-file-l2-1-0.dll",
+      "api-ms-win-core-handle-l1-1-0.dll",
+      "api-ms-win-core-heap-l2-1-0.dll",
+      "api-ms-win-core-interlocked-l1-1-0.dll",
+      "api-ms-win-core-libraryloader-l1-2-0.dll",
+      "api-ms-win-core-libraryloader-l1-2-1.dll",
+      "api-ms-win-core-localization-l1-2-0.dll",
+      "api-ms-win-core-processenvironment-l1-1-0.dll",
+      "api-ms-win-core-processthreads-l1-1-0.dll",
+      "api-ms-win-core-processthreads-l1-1-1.dll",
+      "api-ms-win-core-processtopology-obsolete-l1-1-0.dll",
+      "api-ms-win-core-profile-l1-1-0.dll",
+      "api-ms-win-core-psapi-l1-1-0.dll",
+      "api-ms-win-core-registry-l1-1-0.dll",
+      "api-ms-win-core-rtlsupport-l1-1-0.dll",
+      "api-ms-win-core-string-l1-1-0.dll",
+      "api-ms-win-core-synch-ansi-l1-1-0.dll",
+      "api-ms-win-core-synch-l1-1-0.dll",
+      "api-ms-win-core-synch-l1-2-0.dll",
+      "api-ms-win-core-synch-l1-2-1.dll",
+      "api-ms-win-core-sysinfo-l1-1-0.dll",
+      "api-ms-win-core-sysinfo-l1-2-0.dll",
+      "api-ms-win-core-threadpool-l1-2-0.dll",
+      "api-ms-win-core-timezone-l1-1-0.dll",
+      "api-ms-win-crt-convert-l1-1-0.dll",
+      "api-ms-win-crt-environment-l1-1-0.dll",
+      "api-ms-win-crt-filesystem-l1-1-0.dll",
+      "api-ms-win-crt-heap-l1-1-0.dll",
+      "api-ms-win-crt-locale-l1-1-0.dll",
+      "api-ms-win-crt-math-l1-1-0.dll",
+      "api-ms-win-crt-runtime-l1-1-0.dll",
+      "api-ms-win-crt-stdio-l1-1-0.dll",
+      "api-ms-win-crt-string-l1-1-0.dll",
+      "api-ms-win-crt-time-l1-1-0.dll",
+      "api-ms-win-crt-utility-l1-1-0.dll",
+      "api-ms-win-eventing-provider-l1-1-0.dll",
+      "api-ms-win-security-cryptoapi-l1-1-0.dll",
+      "bcrypt.dll",
+      "CRYPT32.dll",
+      "IPHLPAPI.DLL",
+      "KERNEL32.dll",
+      "MSVCP140.dll",
+      "SHELL32.dll",
+      "USER32.dll",
+      "VCRUNTIME140.dll",
+      "VCRUNTIME140_1.dll",
+      "WINHTTP.dll",
+      "WS2_32.dll"
+    ],
+    "elf": null,
+    "endianness": "little",
+    "entry_point": 5549709008,
+    "exports": [
+      "?BUILD_ID@stamp@@3QEBDEB",
+      "?GIT_BRANCH@stamp@@3QEBDEB",
+      "?GIT_COMMIT_TIME@stamp@@3_JB",
+      "?GIT_SHA@stamp@@3QEBDEB",
+      "?MERGE_BASE_SHA@stamp@@3QEBDEB",
+      "initMallocRedirect"
+    ],
+    "file_sha256": "3ced9e27c540849661fd7d56f4169a493e91a01096fb5b1e3cb9bb7da2277c16",
+    "file_size": 232650096,
+    "format": "pe32_plus",
+    "imports": [
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertCloseStore"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertDuplicateCertificateContext"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertEnumCertificatesInStore"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertFindCertificateInStore"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertFindChainInStore"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertFreeCertificateChain"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertFreeCertificateContext"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertGetCertificateContextProperty"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertOpenStore"
+      },
+      {
+        "library": "CRYPT32.dll",
+        "name": "CertOpenSystemStoreW"
+      },
+      {
+        "library": "IPHLPAPI.DLL",
+        "name": "FreeMibTable"
+      },
+      {
+        "library": "IPHLPAPI.DLL",
+        "name": "GetAdaptersAddresses"
+      },
+      {
+        "library": "IPHLPAPI.DLL",
+        "name": "GetIfEntry2"
+      },
+      {
+        "library": "IPHLPAPI.DLL",
+        "name": "GetIfTable2Ex"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "ConvertThreadToFiber"
+      },
+      {
+        "library": "KERNEL32.dll",
+        "name": "CreateFiber"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0?$basic_ios@DU?$char_traits@D@std@@@std@@IEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0?$basic_iostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0?$codecvt@_WDU_Mbstatet@@@std@@QEAA@_K@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0_Locinfo@std@@QEAA@HPEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0_Locinfo@std@@QEAA@PEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0_Lockit@std@@QEAA@H@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0facet@locale@std@@IEAA@_K@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??0ios_base@std@@IEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1?$basic_ios@DU?$char_traits@D@std@@@std@@UEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1?$basic_iostream@DU?$char_traits@D@std@@@std@@UEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1?$basic_ostream@DU?$char_traits@D@std@@@std@@UEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1?$codecvt@_WDU_Mbstatet@@@std@@MEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1_Locinfo@std@@QEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1_Lockit@std@@QEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1facet@locale@std@@MEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??1ios_base@std@@UEAA@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??4?$_Yarn@D@std@@QEAAAEAV01@PEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??5?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@AEAH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??5?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@AEAI@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@F@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@G@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@H@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@I@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@K@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@M@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@P6AAEAVios_base@1@AEAV21@@Z@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@PEAV?$basic_streambuf@DU?$char_traits@D@std@@@1@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@_K@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??6?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV01@_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "??_8?$basic_ostream@DU?$char_traits@D@std@@@std@@7B@"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Decref@facet@locale@std@@UEAAPEAV_Facet_base@3@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getcat@?$codecvt@_WDU_Mbstatet@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getcat@?$ctype@D@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getcat@?$time_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getcat@?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@SA_KPEAPEBVfacet@locale@2@PEBV42@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getcoll@_Locinfo@std@@QEBA?AU_Collvec@@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getcvt@_Locinfo@std@@QEBA?AU_Cvtvec@@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getfalse@_Locinfo@std@@QEBAPEBDXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Getgloballocale@locale@std@@CAPEAV_Locimp@12@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Gettrue@_Locinfo@std@@QEBAPEBDXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Id_cnt@id@locale@std@@0HA"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Incref@facet@locale@std@@UEAAXXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Init@locale@std@@CAPEAV_Locimp@12@_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Ipfx@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAA_N_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Ipfx@?$basic_istream@_WU?$char_traits@_W@std@@@std@@QEAA_N_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Locimp_Addfac@_Locimp@locale@std@@CAXPEAV123@PEAVfacet@23@_K@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Lock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Makeloc@_Locimp@locale@std@@CAPEAV123@AEBV_Locinfo@3@HPEAV123@PEBV23@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_New_Locimp@_Locimp@locale@std@@CAPEAV123@AEBV123@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_New_Locimp@_Locimp@locale@std@@CAPEAV123@_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Osfx@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAXXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Pninc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Syserror_map@std@@YAPEBDH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Throw_Cpp_error@std@@YAXH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Unlock@?$basic_streambuf@DU?$char_traits@D@std@@@std@@UEAAXXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Winerror_map@std@@YAHH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xbad_alloc@std@@YAXXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xbad_function_call@std@@YAXXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xinvalid_argument@std@@YAXPEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xlength_error@std@@YAXPEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xout_of_range@std@@YAXPEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xregex_error@std@@YAXW4error_type@regex_constants@1@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?_Xruntime_error@std@@YAXPEBD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrAssign@@YAXPEAXPEBX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrCopy@@YAXPEAXPEBX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrCopyException@@YAXPEAXPEBX1@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrCreate@@YAXPEAX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrCurrentException@@YAXPEAX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrDestroy@@YAXPEAX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrRethrow@@YAXPEBX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?__ExceptionPtrToBool@@YA_NPEBX@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?bad@ios_base@std@@QEBA_NXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?c_str@?$_Yarn@D@std@@QEBAPEBDXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?classic@locale@std@@SAAEBV12@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?clear@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAAXH_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?clear@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEAAXH_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?clog@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?cout@std@@3V?$basic_ostream@DU?$char_traits@D@std@@@1@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?eback@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?egptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?eof@ios_base@std@@QEBA_NXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?epptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?fail@ios_base@std@@QEBA_NXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?fill@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAADD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?flush@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?gbump@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?get@?$time_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@QEBA?AV?$istreambuf_iterator@DU?$char_traits@D@std@@@2@V32@0AEAVios_base@2@AEAHPEAUtm@@PEBD4@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?getline@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEAD_JD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?getloc@ios_base@std@@QEBA?AVlocale@2@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?good@ios_base@std@@QEBA_NXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?gptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?id@?$codecvt@_WDU_Mbstatet@@@std@@2V0locale@2@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?id@?$collate@D@std@@2V0locale@2@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?id@?$ctype@D@std@@2V0locale@2@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?id@?$numpunct@D@std@@2V0locale@2@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?id@?$time_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@2V0locale@2@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?id@?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@2V0locale@2@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?imbue@?$basic_ios@DU?$char_traits@D@std@@@std@@QEAA?AVlocale@2@AEBV32@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?imbue@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAXAEBVlocale@2@@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?init@?$basic_ios@DU?$char_traits@D@std@@@std@@IEAAXPEAV?$basic_streambuf@DU?$char_traits@D@std@@@2@_N@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?pbackfail@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?pbase@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?pptr@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEBAPEADXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?put@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@D@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?put@?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@QEBA?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@2@V32@AEAVios_base@2@DPEBUtm@@DD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?put@?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@QEBA?AV?$ostreambuf_iterator@DU?$char_traits@D@std@@@2@V32@AEAVios_base@2@DPEBUtm@@PEBD3@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?read@?$basic_istream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEAD_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?sbumpc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?sbumpc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?seekoff@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@_JHH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?seekpos@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA?AV?$fpos@U_Mbstatet@@@2@V32@H@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setbuf@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAPEAV12@PEAD_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setf@ios_base@std@@QEAAHH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setf@ios_base@std@@QEAAHHH@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setg@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD00@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setp@?$basic_streambuf@DU?$char_traits@D@std@@@std@@IEAAXPEAD0@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setprecision@std@@YA?AU?$_Smanip@_J@1@_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?setw@std@@YA?AU?$_Smanip@_J@1@_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?sgetc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?sgetc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?showmanyc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?snextc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?snextc@?$basic_streambuf@_WU?$char_traits@_W@std@@@std@@QEAAGXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?sputc@?$basic_streambuf@DU?$char_traits@D@std@@@std@@QEAAHD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?sync@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?tellp@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAA?AV?$fpos@U_Mbstatet@@@2@XZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?uflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?uncaught_exceptions@std@@YAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?underflow@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAAHXZ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?wcin@std@@3V?$basic_istream@_WU?$char_traits@_W@std@@@1@A"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?widen@?$basic_ios@DU?$char_traits@D@std@@@std@@QEBADD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?widen@?$basic_ios@_WU?$char_traits@_W@std@@@std@@QEBA_WD@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?write@?$basic_ostream@DU?$char_traits@D@std@@@std@@QEAAAEAV12@PEBD_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?xsgetn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEAD_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "?xsputn@?$basic_streambuf@DU?$char_traits@D@std@@@std@@MEAA_JPEBD_J@Z"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_broadcast"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_do_broadcast_at_thread_exit"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_init_in_situ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_register_at_thread_exit"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_signal"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_unregister_at_thread_exit"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Cnd_wait"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Lock_shared_ptr_spin_lock"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Mtx_init_in_situ"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Mtx_lock"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Mtx_trylock"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Mtx_unlock"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Query_perf_counter"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Query_perf_frequency"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Strcoll"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Strxfrm"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Thrd_detach"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Thrd_hardware_concurrency"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Thrd_id"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Thrd_join"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Thrd_yield"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Unlock_shared_ptr_spin_lock"
+      },
+      {
+        "library": "MSVCP140.dll",
+        "name": "_Xtime_get_ticks"
+      },
+      {
+        "library": "SHELL32.dll",
+        "name": "SHGetKnownFolderPath"
+      },
+      {
+        "library": "SHELL32.dll",
+        "name": "ShellExecuteA"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetClientRect"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetCursor"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetMonitorInfoA"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetWindowLongPtrA"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "GetWindowRect"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "MonitorFromWindow"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "PostQuitMessage"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "SendMessageA"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "SetWindowLongPtrA"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "SetWindowPos"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "SetWindowTextA"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "ShowWindow"
+      },
+      {
+        "library": "USER32.dll",
+        "name": "SystemParametersInfoA"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "_CxxThrowException"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__C_specific_handler"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__CxxFrameHandler3"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__RTDynamicCast"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__current_exception"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__current_exception_context"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__std_exception_copy"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__std_exception_destroy"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__std_terminate"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__std_type_info_compare"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "__std_type_info_hash"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "_purecall"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "memchr"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "memcmp"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "memcpy"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "memmove"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "memset"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "strchr"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "strrchr"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "strstr"
+      },
+      {
+        "library": "VCRUNTIME140.dll",
+        "name": "wcsstr"
+      },
+      {
+        "library": "VCRUNTIME140_1.dll",
+        "name": "__CxxFrameHandler4"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpAddRequestHeaders"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpCloseHandle"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpConnect"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpGetIEProxyConfigForCurrentUser"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpGetProxyForUrl"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpOpen"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpOpenRequest"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpQueryDataAvailable"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpQueryHeaders"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpQueryOption"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpReadData"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpReceiveResponse"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpSendRequest"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpSetOption"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpSetStatusCallback"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpSetTimeouts"
+      },
+      {
+        "library": "WINHTTP.dll",
+        "name": "WinHttpWriteData"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSACloseEvent"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSACreateEvent"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSAEnumNetworkEvents"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSAEventSelect"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSAIoctl"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSAResetEvent"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSASetEvent"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "WSAWaitForMultipleEvents"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "freeaddrinfo"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "getaddrinfo"
+      },
+      {
+        "library": "WS2_32.dll",
+        "name": "inet_ntop"
+      },
+      {
+        "library": "api-ms-win-core-com-l1-1-0.dll",
+        "name": "CoCreateGuid"
+      },
+      {
+        "library": "api-ms-win-core-com-l1-1-0.dll",
+        "name": "CoGetApartmentType"
+      },
+      {
+        "library": "api-ms-win-core-com-l1-1-0.dll",
+        "name": "CoTaskMemFree"
+      },
+      {
+        "library": "api-ms-win-core-com-l1-1-0.dll",
+        "name": "CoWaitForMultipleHandles"
+      },
+      {
+        "library": "api-ms-win-core-console-l1-1-0.dll",
+        "name": "GetConsoleMode"
+      },
+      {
+        "library": "api-ms-win-core-console-l1-1-0.dll",
+        "name": "ReadConsoleA"
+      },
+      {
+        "library": "api-ms-win-core-console-l1-1-0.dll",
+        "name": "ReadConsoleW"
+      },
+      {
+        "library": "api-ms-win-core-console-l1-1-0.dll",
+        "name": "SetConsoleMode"
+      },
+      {
+        "library": "api-ms-win-core-console-l2-1-0.dll",
+        "name": "SetConsoleTextAttribute"
+      },
+      {
+        "library": "api-ms-win-core-debug-l1-1-0.dll",
+        "name": "DebugBreak"
+      },
+      {
+        "library": "api-ms-win-core-debug-l1-1-0.dll",
+        "name": "IsDebuggerPresent"
+      },
+      {
+        "library": "api-ms-win-core-debug-l1-1-0.dll",
+        "name": "OutputDebugStringA"
+      },
+      {
+        "library": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "name": "GetLastError"
+      },
+      {
+        "library": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "name": "RaiseException"
+      },
+      {
+        "library": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "name": "SetLastError"
+      },
+      {
+        "library": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "name": "SetUnhandledExceptionFilter"
+      },
+      {
+        "library": "api-ms-win-core-errorhandling-l1-1-0.dll",
+        "name": "UnhandledExceptionFilter"
+      },
+      {
+        "library": "api-ms-win-core-fibers-l2-1-0.dll",
+        "name": "ConvertFiberToThread"
+      },
+      {
+        "library": "api-ms-win-core-fibers-l2-1-0.dll",
+        "name": "DeleteFiber"
+      },
+      {
+        "library": "api-ms-win-core-fibers-l2-1-0.dll",
+        "name": "SwitchToFiber"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "CreateDirectoryW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "CreateFileW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "DeleteFileW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "FindClose"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "FindFirstFileExW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "FindFirstFileW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "FindNextFileW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetDiskFreeSpaceExW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetDiskFreeSpaceW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetFileAttributesExW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetFileAttributesW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetFileSizeEx"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetFileTime"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "GetFileType"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "ReadFile"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "SetFileAttributesW"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "SetFileInformationByHandle"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "SetFilePointerEx"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-1-0.dll",
+        "name": "WriteFile"
+      },
+      {
+        "library": "api-ms-win-core-file-l1-2-0.dll",
+        "name": "GetTempPathW"
+      },
+      {
+        "library": "api-ms-win-core-file-l2-1-0.dll",
+        "name": "GetFileInformationByHandleEx"
+      },
+      {
+        "library": "api-ms-win-core-file-l2-1-0.dll",
+        "name": "MoveFileExW"
+      },
+      {
+        "library": "api-ms-win-core-handle-l1-1-0.dll",
+        "name": "CloseHandle"
+      },
+      {
+        "library": "api-ms-win-core-heap-l2-1-0.dll",
+        "name": "GlobalFree"
+      },
+      {
+        "library": "api-ms-win-core-heap-l2-1-0.dll",
+        "name": "LocalFree"
+      },
+      {
+        "library": "api-ms-win-core-interlocked-l1-1-0.dll",
+        "name": "InitializeSListHead"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "name": "FreeLibrary"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "name": "GetModuleFileNameW"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "name": "GetModuleHandleA"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "name": "GetModuleHandleExW"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "name": "GetModuleHandleW"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-0.dll",
+        "name": "GetProcAddress"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-1.dll",
+        "name": "LoadLibraryA"
+      },
+      {
+        "library": "api-ms-win-core-libraryloader-l1-2-1.dll",
+        "name": "LoadLibraryW"
+      },
+      {
+        "library": "api-ms-win-core-localization-l1-2-0.dll",
+        "name": "FormatMessageA"
+      },
+      {
+        "library": "api-ms-win-core-localization-l1-2-0.dll",
+        "name": "GetLocaleInfoEx"
+      },
+      {
+        "library": "api-ms-win-core-processenvironment-l1-1-0.dll",
+        "name": "GetEnvironmentVariableW"
+      },
+      {
+        "library": "api-ms-win-core-processenvironment-l1-1-0.dll",
+        "name": "GetStdHandle"
+      },
+      {
+        "library": "api-ms-win-core-processenvironment-l1-1-0.dll",
+        "name": "SetCurrentDirectoryA"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "CreateThread"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "GetCurrentProcess"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "GetCurrentProcessId"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "GetCurrentThread"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "GetCurrentThreadId"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "OpenThread"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "SetThreadPriority"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "TerminateProcess"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "TlsAlloc"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "TlsFree"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "TlsGetValue"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-0.dll",
+        "name": "TlsSetValue"
+      },
+      {
+        "library": "api-ms-win-core-processthreads-l1-1-1.dll",
+        "name": "IsProcessorFeaturePresent"
+      },
+      {
+        "library": "api-ms-win-core-processtopology-obsolete-l1-1-0.dll",
+        "name": "SetThreadAffinityMask"
+      },
+      {
+        "library": "api-ms-win-core-profile-l1-1-0.dll",
+        "name": "QueryPerformanceCounter"
+      },
+      {
+        "library": "api-ms-win-core-profile-l1-1-0.dll",
+        "name": "QueryPerformanceFrequency"
+      },
+      {
+        "library": "api-ms-win-core-psapi-l1-1-0.dll",
+        "name": "K32GetProcessMemoryInfo"
+      },
+      {
+        "library": "api-ms-win-core-registry-l1-1-0.dll",
+        "name": "RegCloseKey"
+      },
+      {
+        "library": "api-ms-win-core-registry-l1-1-0.dll",
+        "name": "RegOpenKeyExA"
+      },
+      {
+        "library": "api-ms-win-core-registry-l1-1-0.dll",
+        "name": "RegQueryValueExA"
+      },
+      {
+        "library": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+        "name": "RtlCaptureContext"
+      },
+      {
+        "library": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+        "name": "RtlLookupFunctionEntry"
+      },
+      {
+        "library": "api-ms-win-core-rtlsupport-l1-1-0.dll",
+        "name": "RtlVirtualUnwind"
+      },
+      {
+        "library": "api-ms-win-core-string-l1-1-0.dll",
+        "name": "MultiByteToWideChar"
+      },
+      {
+        "library": "api-ms-win-core-string-l1-1-0.dll",
+        "name": "WideCharToMultiByte"
+      },
+      {
+        "library": "api-ms-win-core-synch-ansi-l1-1-0.dll",
+        "name": "OpenMutexA"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "AcquireSRWLockExclusive"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "AcquireSRWLockShared"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "CreateEventA"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "CreateEventW"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "DeleteCriticalSection"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "EnterCriticalSection"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "InitializeCriticalSection"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "InitializeCriticalSectionAndSpinCount"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "LeaveCriticalSection"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "ReleaseSRWLockExclusive"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "ReleaseSRWLockShared"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "ResetEvent"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "SetEvent"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "TryAcquireSRWLockExclusive"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "WaitForSingleObject"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-1-0.dll",
+        "name": "WaitForSingleObjectEx"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-2-0.dll",
+        "name": "InitOnceBeginInitialize"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-2-0.dll",
+        "name": "InitOnceComplete"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-2-0.dll",
+        "name": "Sleep"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-2-0.dll",
+        "name": "SleepConditionVariableSRW"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-2-0.dll",
+        "name": "WakeAllConditionVariable"
+      },
+      {
+        "library": "api-ms-win-core-synch-l1-2-1.dll",
+        "name": "WaitForMultipleObjects"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GetLogicalProcessorInformation"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GetSystemTime"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GetSystemTimeAsFileTime"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GetTickCount"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GetTickCount64"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GetVersionExA"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-1-0.dll",
+        "name": "GlobalMemoryStatusEx"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-2-0.dll",
+        "name": "GetNativeSystemInfo"
+      },
+      {
+        "library": "api-ms-win-core-sysinfo-l1-2-0.dll",
+        "name": "GetSystemTimePreciseAsFileTime"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CallbackMayRunLong"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CloseThreadpoolTimer"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CloseThreadpoolWait"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CloseThreadpoolWork"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CreateThreadpoolTimer"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CreateThreadpoolWait"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "CreateThreadpoolWork"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "DisassociateCurrentThreadFromCallback"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "SetThreadpoolTimer"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "SetThreadpoolWait"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "SubmitThreadpoolWork"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "WaitForThreadpoolTimerCallbacks"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "WaitForThreadpoolWaitCallbacks"
+      },
+      {
+        "library": "api-ms-win-core-threadpool-l1-2-0.dll",
+        "name": "WaitForThreadpoolWorkCallbacks"
+      },
+      {
+        "library": "api-ms-win-core-timezone-l1-1-0.dll",
+        "name": "GetTimeZoneInformation"
+      },
+      {
+        "library": "api-ms-win-core-timezone-l1-1-0.dll",
+        "name": "SystemTimeToFileTime"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "_strtoui64"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "_wtoi"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "atof"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "atoi"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "atoll"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "strtod"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "strtof"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "strtol"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "strtoll"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "strtoul"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "strtoull"
+      },
+      {
+        "library": "api-ms-win-crt-convert-l1-1-0.dll",
+        "name": "wcstoull"
+      },
+      {
+        "library": "api-ms-win-crt-environment-l1-1-0.dll",
+        "name": "getenv"
+      },
+      {
+        "library": "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "name": "_stat64i32"
+      },
+      {
+        "library": "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "name": "_wchmod"
+      },
+      {
+        "library": "api-ms-win-crt-filesystem-l1-1-0.dll",
+        "name": "_wstat64"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "_aligned_realloc"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "_msize"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "_set_new_mode"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "calloc"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "free"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "malloc"
+      },
+      {
+        "library": "api-ms-win-crt-heap-l1-1-0.dll",
+        "name": "realloc"
+      },
+      {
+        "library": "api-ms-win-crt-locale-l1-1-0.dll",
+        "name": "_configthreadlocale"
+      },
+      {
+        "library": "api-ms-win-crt-locale-l1-1-0.dll",
+        "name": "localeconv"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "__setusermatherr"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "_dclass"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "_dsign"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "acos"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "acosf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "acosh"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "asin"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "asinf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "asinh"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "atan"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "atan2"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "atan2f"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "atanf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "atanh"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "cbrt"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "cbrtf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "ceil"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "ceilf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "cos"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "cosf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "cosh"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "exp"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "exp2"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "exp2f"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "expf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "expm1"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "fabs"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "floor"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "floorf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "fmax"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "fmin"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "fmod"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "fmodf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "frexp"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "hypot"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "ldexp"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "llround"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "log"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "log10"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "log10f"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "log1p"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "log2"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "logf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "lrint"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "lroundf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "modf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "modff"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "nan"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "nearbyintf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "nextafterf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "pow"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "powf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "round"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "roundf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "sin"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "sinf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "sinh"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "sqrt"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "sqrtf"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "tan"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "tanh"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "trunc"
+      },
+      {
+        "library": "api-ms-win-crt-math-l1-1-0.dll",
+        "name": "truncf"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "__p___argc"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "__p___argv"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_beginthreadex"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_c_exit"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_cexit"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_configure_narrow_argv"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_crt_atexit"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_errno"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_exit"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_get_initial_narrow_environment"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initialize_narrow_environment"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initialize_onexit_table"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initterm"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_initterm_e"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_invalid_parameter_noinfo"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_invoke_watson"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_register_onexit_function"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_register_thread_local_exe_atexit_callback"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_seh_filter_exe"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_set_app_type"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "_set_errno"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "abort"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "exit"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "raise"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "signal"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "strerror"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "strerror_s"
+      },
+      {
+        "library": "api-ms-win-crt-runtime-l1-1-0.dll",
+        "name": "terminate"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__acrt_iob_func"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__p__commode"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vfprintf"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vsnprintf_s"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vsnwprintf_s"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vsprintf"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vsprintf_s"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vsscanf"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "__stdio_common_vswprintf"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_commit"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_fileno"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_fseeki64"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_ftelli64"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_set_fmode"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_setmaxstdio"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_setmode"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_wfopen"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_wfopen_s"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_wfsopen"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "_write"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fclose"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "feof"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "ferror"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fflush"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fgets"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fopen"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fputs"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fread"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fseek"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "ftell"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "fwrite"
+      },
+      {
+        "library": "api-ms-win-crt-stdio-l1-1-0.dll",
+        "name": "setvbuf"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "_strdup"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "_stricmp"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "_strnicmp"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "_wcsdup"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "isalnum"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "isalpha"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "isdigit"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "islower"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "isspace"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "isupper"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "isxdigit"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strcmp"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strcpy"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strcspn"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strlen"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strncmp"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strncpy"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strncpy_s"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strnlen"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strpbrk"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "strspn"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "tolower"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "toupper"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "wcscmp"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "wcslen"
+      },
+      {
+        "library": "api-ms-win-crt-string-l1-1-0.dll",
+        "name": "wcstok_s"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_get_dstbias"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_get_timezone"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_gmtime64_s"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_localtime64_s"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_mktime64"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_time64"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_tzset"
+      },
+      {
+        "library": "api-ms-win-crt-time-l1-1-0.dll",
+        "name": "_wutime64"
+      },
+      {
+        "library": "api-ms-win-crt-utility-l1-1-0.dll",
+        "name": "qsort"
+      },
+      {
+        "library": "api-ms-win-crt-utility-l1-1-0.dll",
+        "name": "rand"
+      },
+      {
+        "library": "api-ms-win-eventing-provider-l1-1-0.dll",
+        "name": "EventWriteTransfer"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptAcquireContextA"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptAcquireContextW"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptCreateHash"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptDecrypt"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptDestroyHash"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptDestroyKey"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptEnumProvidersW"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptExportKey"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptGenRandom"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptGetProvParam"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptGetUserKey"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptReleaseContext"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptSetHashParam"
+      },
+      {
+        "library": "api-ms-win-security-cryptoapi-l1-1-0.dll",
+        "name": "CryptSignHashW"
+      },
+      {
+        "library": "bcrypt.dll",
+        "name": "BCryptGenRandom"
+      }
+    ],
+    "inferences": [
+      {
+        "basis": "OptionalHeader MajorLinkerVersion/MinorLinkerVersion; these fields are also set by other linkers",
+        "confidence": "low",
+        "key": "linker",
+        "value": "MSVC-compatible linker 14.0"
+      }
+    ],
+    "inspector": "bedrock-data-inspect 0.0.1",
+    "pe": {
+      "aslr": true,
+      "characteristics": 34,
+      "control_flow_guard": true,
+      "dll_characteristics": 49504,
+      "entry_rva": 180999888,
+      "high_entropy_va": true,
+      "image_base": 5368709120,
+      "linker_version": "14.0",
+      "machine": 34404,
+      "nx_compat": true,
+      "pdb": {
+        "age": 1,
+        "guid": "55601369814726cb4c4c44205044422e",
+        "path": "D:\\a\\_work\\1\\s\\build\\win32_server_x64\\handheld\\src-server\\Publish\\bedrock_server.pdb"
+      },
+      "size_of_image": 235196416,
+      "subsystem": 3,
+      "time_date_stamp": 1794949344
+    },
+    "relocations": {
+      "sections": [
+        {
+          "entries": 662188,
+          "name": ".reloc(directory bytes)"
+        }
+      ],
+      "total_entries": 662188
+    },
+    "schema_version": 1,
+    "sections": [
+      {
+        "address": 5368713216,
+        "file_offset": 1024,
+        "flags": 1610612768,
+        "kind": "text",
+        "name": ".text",
+        "section_type": null,
+        "sha256": "bd1b8557b8a62b3e02bed4567c69aa15df1d46370b95dd08d335de21a108e83d",
+        "size": 181137782
+      },
+      {
+        "address": 5549854720,
+        "file_offset": 181138944,
+        "flags": 1073741888,
+        "kind": "readonlydata",
+        "name": ".rdata",
+        "section_type": null,
+        "sha256": "2495a885fd9c4f87f4179f50a519d0fb0dd3ccec5e391fbb726c56bf1ee68446",
+        "size": 40116540
+      },
+      {
+        "address": 5589975040,
+        "file_offset": 221255680,
+        "flags": 3221225536,
+        "kind": "data",
+        "name": ".data",
+        "section_type": null,
+        "sha256": "0b3e78048d99043862fc6d63ca076c1fa8f969af92588b076e21ad2f1ae5cfb3",
+        "size": 4268860
+      },
+      {
+        "address": 5594247168,
+        "file_offset": 222987776,
+        "flags": 1073741888,
+        "kind": "readonlydata",
+        "name": ".pdata",
+        "section_type": null,
+        "sha256": "9516283a9f7c416b5a398c4527eaf8bee5588369bed09ea9dbed744f8bb35c1a",
+        "size": 8981100
+      },
+      {
+        "address": 5603229696,
+        "file_offset": 231969280,
+        "flags": 3221225536,
+        "kind": "data",
+        "name": ".tls",
+        "section_type": null,
+        "sha256": "00329c978c0cab7fd762f6281c284e6401dcea4f42932a6944707d61bb37b13d",
+        "size": 6514
+      },
+      {
+        "address": 5603237888,
+        "file_offset": 231975936,
+        "flags": 1073741888,
+        "kind": "readonlydata",
+        "name": ".rsrc",
+        "section_type": null,
+        "sha256": "ea89a6963883da2ab3e1d877bb15e97743a0b99c43048b268d04be257ac2f19f",
+        "size": 1336
+      },
+      {
+        "address": 5603241984,
+        "file_offset": 231977472,
+        "flags": 1107296320,
+        "kind": "other",
+        "name": ".reloc",
+        "section_type": null,
+        "sha256": "1f25cc9aedeec257bd9bedd7db975bf82b612cbe8301ee57bccc95e279aec9b8",
+        "size": 662188
+      }
+    ],
+    "segments": []
+  },
+  "kind": "build",
+  "package": {
+    "etag": "\"0x8DF45BB666B07E4\"",
+    "hashes": [
+      {
+        "algorithm": "sha256",
+        "origin": "computed_by_rustone",
+        "value": "29b3fa28cc509cc11034f42d6be5e979263f7984f06fb465b4c42e3102e1d6ff"
+      },
+      {
+        "algorithm": "md5",
+        "origin": "published_by_source",
+        "value": "556aae07eadafb13588ab8bbba48d2f9"
+      }
+    ],
+    "last_modified": "Wed, 18 Nov 2026 21:32:08 GMT",
+    "size": 88757286
+  },
+  "published_at": null,
+  "recorded_at": "2026-12-06T16:28:42Z",
+  "recorded_by": "bedrock-data 0.0.1",
+  "schema_version": 1,
+  "signature": {
+    "reason": "no signing key configured",
+    "status": "unsigned"
+  },
+  "source": {
+    "provenance": [
+      {
+        "kind": "official_source",
+        "note": "undocumented JSON endpoint behind the minecraft.net Bedrock download page; not a published API and may change without notice. Architecture is not stated by the endpoint: x86_64 is inferred from the official download type.",
+        "observed_at": "2026-12-06T16:28:24Z",
+        "source_id": "minecraft-services-download-links",
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links"
+      },
+      {
+        "kind": "computed",
+        "note": "archive and executable hashes computed by Rustone from the downloaded bytes",
+        "observed_at": "2026-12-06T16:28:42Z",
+        "source_id": "bedrock-data-download",
+        "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.66.1.zip"
+      }
+    ],
+    "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.66.1.zip"
+  }
+}

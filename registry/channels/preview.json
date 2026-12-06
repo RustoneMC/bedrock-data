@@ -1,0 +1,27 @@
+{
+  "channel": "preview",
+  "latest": {
+    "linux": {
+      "architecture": "x86_64",
+      "builds": [
+        "8e126a05a241919219c91bd3d917c2cc500ebf072d7888cfc88dd2c3658ff5db"
+      ],
+      "published_size": 103160748,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.20.zip",
+      "version": "1.27.0.20"
+    },
+    "windows": {
+      "architecture": "x86_64",
+      "builds": [
+        "fc307ababf3532b5632a22dbab40a1fb7a75f1624fafbaebfdf2c20d76853a3d"
+      ],
+      "published_size": 105341625,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.20.zip",
+      "version": "1.27.0.20"
+    }
+  },
+  "schema_version": 1,
+  "versions": [
+    "1.27.0.20"
+  ]
+}

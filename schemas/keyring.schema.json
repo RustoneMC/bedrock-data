@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RustoneMC/bedrock-data/schemas/keyring.schema.json",
+  "title": "Rustone Bedrock Data: keyring",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "keys": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "key_id": {
+            "type": "string",
+            "pattern": "^ed25519:[0-9a-f]{16}$"
+          },
+          "algorithm": {
+            "const": "ed25519"
+          },
+          "public_key": {
+            "type": "string",
+            "minLength": 43
+          },
+          "status": {
+            "enum": [
+              "active",
+              "retired",
+              "revoked"
+            ]
+          },
+          "comment": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "revoked_at": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date-time"
+          }
+        },
+        "required": [
+          "key_id",
+          "algorithm",
+          "public_key",
+          "status",
+          "comment",
+          "revoked_at"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "keys"
+  ],
+  "additionalProperties": false
+}

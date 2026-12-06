@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RustoneMC/bedrock-data/schemas/index.schema.json",
+  "title": "Rustone Bedrock Data: index",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "format": {
+      "const": "rustone-bedrock-data-registry"
+    },
+    "channels": {
+      "type": "object",
+      "properties": {
+        "release": {
+          "type": "string"
+        },
+        "preview": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "release",
+        "preview"
+      ],
+      "additionalProperties": false
+    },
+    "paths": {
+      "type": "object",
+      "properties": {
+        "releases": {
+          "type": "string"
+        },
+        "builds": {
+          "type": "string"
+        },
+        "compatibility": {
+          "type": "string"
+        },
+        "keys": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "releases",
+        "builds",
+        "compatibility",
+        "keys"
+      ],
+      "additionalProperties": false
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "releases": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "builds": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "compatibility": {
+          "type": "integer",
+          "minimum": 0
+        }
+      },
+      "required": [
+        "releases",
+        "builds",
+        "compatibility"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "format",
+    "channels",
+    "paths",
+    "counts"
+  ],
+  "additionalProperties": false
+}

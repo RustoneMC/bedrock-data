@@ -1,0 +1,11 @@
+{
+  "description": "Reference values supplied by the maintainer for comparison. They are NOT used by the code; `tests/validate-local-bds.sh` compares what the inspector computes against them.",
+  "version": "1.26.66.1",
+  "platform": "linux",
+  "gnu_build_id": "5c51eac8c55341d7defb1b7cdd419a8be5f49a4c",
+  "sha256": "dba89ef48dfd54b26ecaaff2554bfb0f06008a37a1645285c42d2fd62f409887",
+  "format": "elf64",
+  "architecture": "x86_64",
+  "pie": true,
+  "stripped": true
+}

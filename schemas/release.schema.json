@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/RustoneMC/bedrock-data/schemas/release.schema.json",
+  "title": "Rustone Bedrock Data: release",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(\\.(0|[1-9][0-9]*))?$"
+    },
+    "sightings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "channel": {
+            "enum": [
+              "release",
+              "preview"
+            ]
+          },
+          "platform": {
+            "enum": [
+              "linux",
+              "windows"
+            ]
+          },
+          "architecture": {
+            "enum": [
+              "x86_64",
+              "x86",
+              "aarch64",
+              "arm",
+              "other"
+            ]
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "availability": {
+            "enum": [
+              "available",
+              "unavailable",
+              "unknown"
+            ]
+          },
+          "http_status": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 599
+          },
+          "published_size": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "published_md5": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "pattern": "^[0-9a-f]{32}$"
+          },
+          "etag": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "last_modified": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "discovered_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "republished": {
+            "type": "boolean"
+          },
+          "provenance": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string"
+              },
+              "kind": {
+                "enum": [
+                  "official_source",
+                  "computed",
+                  "manual"
+                ]
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "observed_at": {
+                "type": "string",
+                "format": "date-time"
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              }
+            },
+            "required": [
+              "source_id",
+              "kind",
+              "url",
+              "observed_at",
+              "note"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "channel",
+          "platform",
+          "architecture",
+          "url",
+          "availability",
+          "http_status",
+          "published_size",
+          "published_md5",
+          "etag",
+          "last_modified",
+          "discovered_at",
+          "republished",
+          "provenance"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "builds": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "channel": {
+            "enum": [
+              "release",
+              "preview"
+            ]
+          },
+          "platform": {
+            "enum": [
+              "linux",
+              "windows"
+            ]
+          },
+          "architecture": {
+            "enum": [
+              "x86_64",
+              "x86",
+              "aarch64",
+              "arm",
+              "other"
+            ]
+          },
+          "executable_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          }
+        },
+        "required": [
+          "channel",
+          "platform",
+          "architecture",
+          "executable_sha256"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "version",
+    "sightings",
+    "builds"
+  ],
+  "additionalProperties": false
+}

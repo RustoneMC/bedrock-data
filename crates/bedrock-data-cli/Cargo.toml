@@ -1,0 +1,33 @@
+[package]
+name = "bedrock-data-cli"
+description = "bedrock-data command line interface"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[[bin]]
+name = "bedrock-data"
+path = "src/main.rs"
+
+[dependencies]
+bedrock-data-core.workspace = true
+bedrock-data-discovery.workspace = true
+bedrock-data-download.workspace = true
+bedrock-data-inspect.workspace = true
+bedrock-data-integrity.workspace = true
+bedrock-data-registry.workspace = true
+clap.workspace = true
+tokio.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+chrono.workspace = true
+hex.workspace = true
+sha2.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

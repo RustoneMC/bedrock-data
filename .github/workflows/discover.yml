@@ -1,0 +1,61 @@
+# Periodic, metadata-only discovery of official Bedrock Dedicated Server releases.
+#
+# * Downloads nothing and stores no Mojang binaries: it only HEADs the official URLs.
+# * Idempotent: an unchanged upstream produces no diff and therefore no pull request.
+# * Never pushes to the default branch: changes go to a fixed branch + pull request for review.
+# * Does not sign anything. Automatic publication of signed manifests stays disabled until a
+#   key-management policy exists (see docs/security.md).
+name: Discover releases
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+# One registry update at a time; a running job is never cancelled half-way.
+concurrency:
+  group: registry-update
+  cancel-in-progress: false
+
+permissions:
+  contents: write        # push the automation branch
+  pull-requests: write   # open/update the pull request
+
+env:
+  CARGO_TERM_COLOR: always
+  BRANCH: automation/registry-discovery
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install stable --profile minimal
+      - run: cargo build --release
+      - name: Validate registry before touching it
+        run: ./target/release/bedrock-data registry validate
+      - name: Discover
+        run: ./target/release/bedrock-data discover --report "$RUNNER_TEMP/report.md"
+      - name: Validate registry after update
+        run: ./target/release/bedrock-data registry validate
+      - name: Open or update the pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain registry)" ]; then
+            echo "No registry changes."; cat "$RUNNER_TEMP/report.md"; exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add registry
+          git commit -m "registry: record newly discovered Bedrock Dedicated Server releases"
+          git push --force origin "$BRANCH"
+          if gh pr view "$BRANCH" >/dev/null 2>&1; then
+            gh pr edit "$BRANCH" --body-file "$RUNNER_TEMP/report.md"
+          else
+            gh pr create --head "$BRANCH" --base "${{ github.event.repository.default_branch }}" \
+              --title "registry: new Bedrock Dedicated Server release data" \
+              --body-file "$RUNNER_TEMP/report.md"
+          fi
