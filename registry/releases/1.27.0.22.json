@@ -1,0 +1,49 @@
+{
+  "builds": [],
+  "schema_version": 1,
+  "sightings": [
+    {
+      "architecture": "x86_64",
+      "availability": "available",
+      "channel": "preview",
+      "discovered_at": "2026-12-12T09:45:04Z",
+      "etag": "\"0x8DF5612FC77CDB7\"",
+      "http_status": 200,
+      "last_modified": "Wed, 09 Dec 2026 16:39:25 GMT",
+      "platform": "linux",
+      "provenance": {
+        "kind": "official_source",
+        "note": "undocumented JSON endpoint behind the minecraft.net Bedrock download page; not a published API and may change without notice. Architecture is not stated by the endpoint: x86_64 is inferred from the official download type.",
+        "observed_at": "2026-12-12T09:45:04Z",
+        "source_id": "minecraft-services-download-links",
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links"
+      },
+      "published_md5": "b94fa66e55502d6670451c7cfa2422c8",
+      "published_size": 101967456,
+      "republished": false,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux-preview/bedrock-server-1.27.0.22.zip"
+    },
+    {
+      "architecture": "x86_64",
+      "availability": "available",
+      "channel": "preview",
+      "discovered_at": "2026-12-12T09:45:04Z",
+      "etag": "\"0x8DF5612CBEA3EA4\"",
+      "http_status": 200,
+      "last_modified": "Wed, 09 Dec 2026 16:38:04 GMT",
+      "platform": "windows",
+      "provenance": {
+        "kind": "official_source",
+        "note": "undocumented JSON endpoint behind the minecraft.net Bedrock download page; not a published API and may change without notice. Architecture is not stated by the endpoint: x86_64 is inferred from the official download type.",
+        "observed_at": "2026-12-12T09:45:04Z",
+        "source_id": "minecraft-services-download-links",
+        "url": "https://net-secondary.web.minecraft-services.net/api/v1.0/download/links"
+      },
+      "published_md5": "0480dbebb63af46637c6c75e60438abf",
+      "published_size": 106034793,
+      "republished": false,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win-preview/bedrock-server-1.27.0.22.zip"
+    }
+  ],
+  "version": "1.27.0.22"
+}

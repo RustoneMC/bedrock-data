@@ -3,25 +3,22 @@
   "latest": {
     "linux": {
       "architecture": "x86_64",
-      "builds": [
-        "dba89ef48dfd54b26ecaaff2554bfb0f06008a37a1645285c42d2fd62f409887"
-      ],
-      "published_size": 98095547,
-      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.66.1.zip",
-      "version": "1.26.66.1"
+      "builds": [],
+      "published_size": 101997733,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-linux/bedrock-server-1.26.70.3.zip",
+      "version": "1.26.70.3"
     },
     "windows": {
       "architecture": "x86_64",
-      "builds": [
-        "3ced9e27c540849661fd7d56f4169a493e91a01096fb5b1e3cb9bb7da2277c16"
-      ],
-      "published_size": 88757286,
-      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.66.1.zip",
-      "version": "1.26.66.1"
+      "builds": [],
+      "published_size": 92909918,
+      "url": "https://www.minecraft.net/bedrockdedicatedserver/bin-win/bedrock-server-1.26.70.3.zip",
+      "version": "1.26.70.3"
     }
   },
   "schema_version": 1,
   "versions": [
+    "1.26.70.3",
     "1.26.66.1"
   ]
 }
